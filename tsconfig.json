@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2019",                    // Upgrade to modern JS for features like Object.values
+    "module": "commonjs",                  // Node default
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,               // Allows default imports from CommonJS
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                        // Enables strict type checking
+    "skipLibCheck": true,                  // Skip checking type declarations for faster build
+    "moduleResolution": "node",            // Important for Node modules
+    "types": ["node"],                     // Include Node.js type definitions
+    "lib": ["es2019"]                      // Include ES2019 library for modern JS features
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
